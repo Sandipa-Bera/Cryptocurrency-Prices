@@ -1,0 +1,32 @@
+body{
+  font-family: 'Arial', sans-serif;
+  background-color:#ffe3c8 ;
+  margin: 0;
+  padding: 20px;
+  font-weight: lighter;
+  padding:0;
+}
+
+#header{
+ background-color:#ffc691 ;
+ width:200px;
+ height:auto;
+ padding:10px;
+ border-radius: 10px;
+ box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+ margin: 50px auto;
+ color: #514f4f;
+ text-align: left;
+}
+
+h3{
+  margin: 10px 0;
+  font-weight: normal;
+}
+h1{
+  text-align: center;
+  color: #333;
+  margin-top:100px;
+  margin-bottom:0px;
+
+}
